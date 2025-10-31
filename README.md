@@ -1,6 +1,6 @@
 # BookIt: Experiences & Slots 🎫
 
-A beautiful fullstack travel booking platform featuring amazing Indian tourist destinations. Users can discover experiences, select time slots, and complete bookings seamlessly.
+A beautiful fullstack travel booking platform featuring amazing Indian tourist destinations. Users can discover experiences, select time slots, and complete bookings seamlessly with prices in Indian Rupees (₹).
 
 ## ✨ Features
 
@@ -16,7 +16,8 @@ A beautiful fullstack travel booking platform featuring amazing Indian tourist d
   - Udaipur Lake Palace Cruise
 - **Real-time Availability**: See available time slots with capacity tracking
 - **Smart Booking**: Prevent double-booking with atomic slot updates
-- **Promo Codes**: Apply discount codes (SAVE10, FLAT100, WELCOME25)
+- **Promo Codes**: Apply discount codes (SAVE10, FLAT500, WELCOME25)
+- **Indian Pricing**: All prices displayed in Indian Rupees (₹)
 - **Responsive Design**: Works perfectly on mobile, tablet, and desktop
 - **Beautiful UI**: Clean, modern interface following best design practices
 - **Live Images**: High-quality images from Pexels (royalty-free)
@@ -181,7 +182,7 @@ The application follows a comprehensive design system with:
 ## 💳 Available Promo Codes
 
 - **SAVE10** - 10% off your booking
-- **FLAT100** - $100 flat discount
+- **FLAT500** - ₹500 flat discount
 - **WELCOME25** - 25% off (new users)
 
 ## 🧪 Testing the Application
