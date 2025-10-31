@@ -297,7 +297,7 @@ export async function seedDatabase() {
         const availableSpots = totalSpots - bookedSpots;
         
         slots.push({
-          experienceId: experience._id.toString(),
+          experienceId: String(experience._id),
           date,
           time,
           availableSpots,

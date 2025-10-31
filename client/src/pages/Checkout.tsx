@@ -62,10 +62,10 @@ export default function Checkout() {
 
   const validatePromoMutation = useMutation({
     mutationFn: async (code: string) => {
-      return await apiRequest("POST", "/api/promo/validate", { code });
+      return await apiRequest<{ valid: boolean; discountType?: string; discountValue?: number; error?: string }>("POST", "/api/promo/validate", { code });
     },
-    onSuccess: (data: any) => {
-      if (data.valid) {
+    onSuccess: (data) => {
+      if (data.valid && data.discountValue) {
         const basePrice = (experience?.pricePerPerson || 0) * numberOfPeople;
         const discountAmount = data.discountType === "percentage"
           ? (basePrice * data.discountValue) / 100
@@ -90,7 +90,7 @@ export default function Checkout() {
     },
   });
 
-  const bookingMutation = useMutation({
+  const bookingMutation = useMutation<Booking, Error, CheckoutFormData>({
     mutationFn: async (data: CheckoutFormData) => {
       const bookingData = {
         experienceId: experienceId!,
@@ -106,9 +106,9 @@ export default function Checkout() {
         totalPrice: (experience!.pricePerPerson * numberOfPeople) - discount,
       };
 
-      return await apiRequest("POST", "/api/bookings", bookingData);
+      return await apiRequest<Booking>("POST", "/api/bookings", bookingData);
     },
-    onSuccess: (booking: Booking) => {
+    onSuccess: (booking) => {
       setLocation(`/result?bookingId=${booking._id}`);
     },
     onError: () => {

@@ -18,7 +18,8 @@ export function SlotSelector({ slots, selectedSlot, onSlotSelect }: SlotSelector
   const [selectedDate, setSelectedDate] = useState<Date>();
 
   // Get unique dates from slots
-  const availableDates = [...new Set(slots.map(s => s.date))].map(d => new Date(d));
+  const uniqueDates = new Set(slots.map(s => s.date));
+  const availableDates = Array.from(uniqueDates).map(d => new Date(d));
   
   // Get slots for selected date
   const slotsForDate = selectedDate
