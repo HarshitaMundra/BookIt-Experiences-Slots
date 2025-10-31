@@ -11,17 +11,17 @@ export async function seedDatabase() {
 
   console.log("Seeding database...");
 
-  // Image mappings
+  // Image mappings - using Unsplash for royalty-free images
   const imageMap = {
-    kayaking: "/generated_images/Kayaking_ocean_adventure_activity_4dbb06dc.png",
-    cooking: "/generated_images/Cooking_class_cultural_experience_936ade72.png",
-    paragliding: "/generated_images/Paragliding_coastal_adventure_sport_5a045cbf.png",
-    cityTour: "/generated_images/City_walking_tour_experience_eb1fead9.png",
-    scuba: "/generated_images/Scuba_diving_underwater_adventure_2b581906.png",
-    wine: "/generated_images/Wine_tasting_vineyard_experience_b709d4f9.png",
-    biking: "/generated_images/Mountain_biking_forest_adventure_ca98d1b0.png",
-    yoga: "/generated_images/Beach_yoga_wellness_retreat_33735aff.png",
-    balloon: "/generated_images/Hot_air_balloon_sunrise_db8ff317.png",
+    kayaking: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+    cooking: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80",
+    paragliding: "https://images.unsplash.com/photo-1582825431513-0c87413b1f1e?w=800&q=80",
+    cityTour: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800&q=80",
+    scuba: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80",
+    wine: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80",
+    biking: "https://images.unsplash.com/photo-1541625602330-2277a4c46182?w=800&q=80",
+    yoga: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
+    balloon: "https://images.unsplash.com/photo-1498503182468-3b51cbb6cb24?w=800&q=80",
   };
 
   // Create Experiences
