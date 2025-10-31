@@ -12,11 +12,13 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link href="/" data-testid="link-home">
-            <a className="flex items-center gap-2 hover-elevate active-elevate-2 px-3 py-2 rounded-md">
-              <Calendar className="h-6 w-6 text-primary" />
-              <span className="font-heading text-xl font-bold">BookIt</span>
-            </a>
+          <Link 
+            href="/" 
+            className="flex items-center gap-2 hover-elevate active-elevate-2 px-3 py-2 rounded-md"
+            data-testid="link-home"
+          >
+            <Calendar className="h-6 w-6 text-primary" />
+            <span className="font-heading text-xl font-bold">BookIt</span>
           </Link>
 
           {/* Desktop Navigation */}
