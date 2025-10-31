@@ -28,10 +28,10 @@ export function PriceSummary({
       <div className="space-y-3">
         <div className="flex justify-between text-sm">
           <span className="text-muted-foreground">
-            ${basePrice} × {numberOfPeople} {numberOfPeople === 1 ? 'person' : 'people'}
+            ₹{basePrice} × {numberOfPeople} {numberOfPeople === 1 ? 'person' : 'people'}
           </span>
           <span className="font-medium" data-testid="text-subtotal">
-            ${subtotal.toFixed(2)}
+            ₹{subtotal.toFixed(2)}
           </span>
         </div>
 
@@ -45,7 +45,7 @@ export function PriceSummary({
               </Badge>
             </div>
             <span className="font-medium text-green-600" data-testid="text-discount">
-              -${discount.toFixed(2)}
+              -₹{discount.toFixed(2)}
             </span>
           </div>
         )}
@@ -56,7 +56,7 @@ export function PriceSummary({
           <span className="font-semibold text-lg">Total</span>
           <div className="text-right">
             <div className="font-heading font-bold text-2xl" data-testid="text-total">
-              ${total.toFixed(2)}
+              ₹{total.toFixed(2)}
             </div>
             <div className="text-xs text-muted-foreground">
               All taxes included

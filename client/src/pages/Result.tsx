@@ -220,10 +220,10 @@ export default function Result() {
             <div className="space-y-2">
               <div className="flex justify-between text-sm">
                 <span className="text-muted-foreground">
-                  ${booking.basePrice} × {booking.numberOfPeople} {booking.numberOfPeople === 1 ? "person" : "people"}
+                  ₹{booking.basePrice} × {booking.numberOfPeople} {booking.numberOfPeople === 1 ? "person" : "people"}
                 </span>
                 <span className="font-medium">
-                  ${(booking.basePrice * booking.numberOfPeople).toFixed(2)}
+                  ₹{(booking.basePrice * booking.numberOfPeople).toFixed(2)}
                 </span>
               </div>
 
@@ -233,7 +233,7 @@ export default function Result() {
                     Discount ({booking.promoCode})
                   </span>
                   <span className="font-medium text-green-600">
-                    -${booking.discount.toFixed(2)}
+                    -₹{booking.discount.toFixed(2)}
                   </span>
                 </div>
               )}
@@ -243,7 +243,7 @@ export default function Result() {
               <div className="flex justify-between items-baseline pt-2">
                 <span className="font-semibold text-lg">Total Paid</span>
                 <span className="font-heading font-bold text-3xl" data-testid="text-total-price">
-                  ${booking.totalPrice.toFixed(2)}
+                  ₹{booking.totalPrice.toFixed(2)}
                 </span>
               </div>
             </div>

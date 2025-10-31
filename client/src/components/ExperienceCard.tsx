@@ -54,7 +54,7 @@ export function ExperienceCard({ experience }: ExperienceCardProps) {
             
             <div className="text-right">
               <div className="font-heading font-bold text-xl" data-testid={`text-price-${experience._id}`}>
-                ${experience.pricePerPerson}
+                ₹{experience.pricePerPerson}
               </div>
               <div className="text-xs text-muted-foreground">per person</div>
             </div>
